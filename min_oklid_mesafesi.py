@@ -9,7 +9,7 @@ points = [(3,4),(5,6),(5,12),(7,24)]
 
 # Öklid Mesafesi Fonksiyonu  
 def euclideanDistance(point_1,point_2):
-    return math.sqrt((point_2[0] - point_1[0])^2 + (point_2[1] - point_1[1])^2) # math kütüphanesinin sqrt fonksiyonu ile karekökünü alıyoruz.
+    return math.sqrt((point_2[0] - point_1[0])**2 + (point_2[1] - point_1[1])**2) # math kütüphanesinin sqrt fonksiyonu ile karekökünü alıyoruz.
 
 # Mesafeleri kaydedebilmek için bir liste tanımlıyoruz.
 distances = [] 
